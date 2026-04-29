@@ -29,6 +29,19 @@ export default function Home() {
               Server-Sent Events (SSE) and the Web Streams API.
             </span>
           </Link>
+          <Link
+            href="/tutorials/partial-json"
+            className="flex flex-col gap-1 rounded-xl border border-zinc-200 dark:border-zinc-800 p-6 hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-colors"
+          >
+            <span className="text-lg font-medium text-black dark:text-zinc-50">
+              Streaming Structured JSON with partial-json →
+            </span>
+            <span className="text-sm text-zinc-500 dark:text-zinc-400">
+              Parse incomplete JSON in real-time as an AI streams it token by
+              token, and render a live structured UI using the partial-json
+              library.
+            </span>
+          </Link>
         </div>
       </main>
     </div>
