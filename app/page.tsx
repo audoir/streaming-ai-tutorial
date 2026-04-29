@@ -42,6 +42,32 @@ export default function Home() {
               library.
             </span>
           </Link>
+          <Link
+            href="/tutorials/stream-text"
+            className="flex flex-col gap-1 rounded-xl border border-zinc-200 dark:border-zinc-800 p-6 hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-colors"
+          >
+            <span className="text-lg font-medium text-black dark:text-zinc-50">
+              Stream Text from GPT →
+            </span>
+            <span className="text-sm text-zinc-500 dark:text-zinc-400">
+              Use the Vercel AI SDK&apos;s streamText and useCompletion hook to
+              stream GPT responses token-by-token in real-time with minimal
+              boilerplate.
+            </span>
+          </Link>
+          <Link
+            href="/tutorials/stream-object"
+            className="flex flex-col gap-1 rounded-xl border border-zinc-200 dark:border-zinc-800 p-6 hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-colors"
+          >
+            <span className="text-lg font-medium text-black dark:text-zinc-50">
+              Stream Object with Zod Schema →
+            </span>
+            <span className="text-sm text-zinc-500 dark:text-zinc-400">
+              Use streamObject and experimental_useObject to stream a complex,
+              nested JSON object in real-time — validated by a Zod schema as
+              each field arrives.
+            </span>
+          </Link>
         </div>
       </main>
     </div>
